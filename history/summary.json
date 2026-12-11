@@ -25,10 +25,10 @@
     "icon": "https://cdn0.iconfinder.com/data/icons/kameleon-free-pack-rounded/110/Clipboard-Plan-48.png",
     "slug": "logpaste",
     "status": "down",
-    "uptime": "90.50%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptime": "90.49%",
+    "uptimeDay": "92.77%",
+    "uptimeWeek": "98.97%",
+    "uptimeMonth": "99.76%",
     "uptimeYear": "76.69%",
     "time": 201,
     "timeDay": 0,
@@ -128,7 +128,7 @@
       "2026-08-12": 40,
       "2026-08-19": 40,
       "2026-09-20": 112,
-      "2026-12-11": 0
+      "2026-12-11": 104
     }
   },
   {
@@ -162,12 +162,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "84.90%",
+    "uptimeYear": "84.91%",
     "time": 2812,
     "timeDay": 1368,
     "timeWeek": 1429,
     "timeMonth": 1723,
-    "timeYear": 3193,
+    "timeYear": 3201,
     "dailyMinutesDown": {
       "2025-12-14": 15,
       "2025-12-24": 36,
