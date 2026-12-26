@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 208,
-    "timeDay": 187,
-    "timeWeek": 209,
-    "timeMonth": 169,
+    "timeDay": 137,
+    "timeWeek": 192,
+    "timeMonth": 166,
     "timeYear": 192,
     "dailyMinutesDown": {
       "2026-01-26": 24
@@ -24,17 +24,17 @@
     "url": "https://logpaste.com",
     "icon": "https://cdn0.iconfinder.com/data/icons/kameleon-free-pack-rounded/110/Clipboard-Plan-48.png",
     "slug": "logpaste",
-    "status": "down",
+    "status": "up",
     "uptime": "90.55%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.45%",
+    "uptimeDay": "97.62%",
+    "uptimeWeek": "99.66%",
+    "uptimeMonth": "98.37%",
     "uptimeYear": "80.56%",
     "time": 200,
-    "timeDay": 197,
-    "timeWeek": 134,
+    "timeDay": 173,
+    "timeWeek": 136,
     "timeMonth": 153,
-    "timeYear": 198,
+    "timeYear": 197,
     "dailyMinutesDown": {
       "2026-01-17": 1126,
       "2026-01-16": 1440,
@@ -115,7 +115,7 @@
       "2026-09-20": 112,
       "2026-12-11": 447,
       "2026-12-17": 232,
-      "2026-12-26": 0
+      "2026-12-26": 34
     }
   },
   {
@@ -130,10 +130,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 345,
-    "timeDay": 354,
-    "timeWeek": 392,
-    "timeMonth": 374,
-    "timeYear": 335,
+    "timeDay": 389,
+    "timeWeek": 396,
+    "timeMonth": 376,
+    "timeYear": 336,
     "dailyMinutesDown": {
       "2026-03-13": 29,
       "2026-07-18": 40
@@ -150,11 +150,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "84.92%",
-    "time": 2769,
-    "timeDay": 1382,
-    "timeWeek": 1301,
-    "timeMonth": 1661,
-    "timeYear": 3294,
+    "time": 2766,
+    "timeDay": 1252,
+    "timeWeek": 1275,
+    "timeMonth": 1644,
+    "timeYear": 3289,
     "dailyMinutesDown": {
       "2025-12-30": 15,
       "2025-12-31": 33,
@@ -256,10 +256,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 247,
-    "timeDay": 151,
-    "timeWeek": 159,
-    "timeMonth": 142,
+    "time": 246,
+    "timeDay": 167,
+    "timeWeek": 163,
+    "timeMonth": 143,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-07-19": 201
