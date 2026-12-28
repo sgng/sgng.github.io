@@ -13,7 +13,7 @@
     "time": 208,
     "timeDay": 195,
     "timeWeek": 190,
-    "timeMonth": 171,
+    "timeMonth": 169,
     "timeYear": 191,
     "dailyMinutesDown": {
       "2026-01-26": 24
@@ -26,14 +26,14 @@
     "slug": "logpaste",
     "status": "down",
     "uptime": "90.56%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.66%",
-    "uptimeMonth": "98.37%",
+    "uptimeDay": "93.08%",
+    "uptimeWeek": "98.67%",
+    "uptimeMonth": "98.14%",
     "uptimeYear": "81.11%",
     "time": 199,
     "timeDay": 67,
     "timeWeek": 122,
-    "timeMonth": 153,
+    "timeMonth": 154,
     "timeYear": 197,
     "dailyMinutesDown": {
       "2026-01-17": 1126,
@@ -114,7 +114,7 @@
       "2026-12-11": 447,
       "2026-12-17": 232,
       "2026-12-26": 34,
-      "2026-12-28": 0
+      "2026-12-28": 100
     }
   },
   {
@@ -152,7 +152,7 @@
     "time": 2761,
     "timeDay": 1829,
     "timeWeek": 1397,
-    "timeMonth": 1681,
+    "timeMonth": 1702,
     "timeYear": 3296,
     "dailyMinutesDown": {
       "2025-12-30": 15,
@@ -258,7 +258,7 @@
     "time": 245,
     "timeDay": 52,
     "timeWeek": 166,
-    "timeMonth": 144,
+    "timeMonth": 143,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-07-19": 201
